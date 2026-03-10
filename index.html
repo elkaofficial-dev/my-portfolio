@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Bot Developer</title>
+    
+    <!-- Шрифты: Poppins для заголовков, Fira Code для кода -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Иконки и Анимации -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Фоновые пятна (Glow effect) -->
+    <div class="glow-bg"></div>
+    <div class="glow-bg-2"></div>
+
+    <nav>
+        <div class="logo">&lt;BotDev/&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#about">01. Обо мне</a></li>
+            <li><a href="#skills">02. Навыки</a></li>
+            <li><a href="#portfolio">03. Проекты</a></li>
+            <li><a href="#contact" class="btn-nav">Связаться</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-text" data-aos="fade-right">
+                <p class="subtitle">Привет, меня зовут</p>
+                <h1>elkaofficial-dev.</h1>
+                <h2>Я создаю <span class="typing-text"></span></h2>
+                <p class="description">
+                    Профессиональная разработка Telegram ботов на Python. 
+                    Интеграция AI, платежных систем и автоматизация бизнеса.
+                </p>
+                <div class="buttons">
+                    <a href="#portfolio" class="btn primary">Мои работы <i class="fas fa-arrow-right"></i></a>
+                    <a href="https://github.com/elkaofficial-dev" target="_blank" class="btn outline"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <!-- Визуализация кода (Fake Terminal) -->
+            <div class="hero-visual" data-aos="fade-left">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="title">bot_main.py</span>
+                    </div>
+                    <div class="window-body">
+                        <div class="line"><span class="keyword">import</span> <span class="variable">telebot</span></div>
+                        <div class="line"><span class="keyword">from</span> <span class="variable">ai</span> <span class="keyword">import</span> <span class="function">ChatGPT</span></div>
+                        <br>
+                        <div class="line"><span class="comment"># Initialize Bot</span></div>
+                        <div class="line"><span class="variable">bot</span> = <span class="variable">telebot</span>.<span class="function">TeleBot</span>(<span class="string">"TOKEN"</span>)</div>
+                        <br>
+                        <div class="line"><span class="decorator">@bot.message_handler</span>(commands=[<span class="string">'start'</span>])</div>
+                        <div class="line"><span class="keyword">def</span> <span class="function">start</span>(message):</div>
+                        <div class="line indent">    <span class="variable">bot</span>.<span class="function">reply_to</span>(message, <span class="string">"Привет! Я онлайн 🚀"</span>)</div>
+                        <br>
+                        <div class="line"><span class="keyword">if</span> __name__ == <span class="string">"__main__"</span>:</div>
+                        <div class="line indent">    <span class="variable">bot</span>.<span class="function">polling</span>()</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <h2 class="section-title" data-aos="fade-up"><span>01.</span> Обо мне</h2>
+        <div class="content-box glass" data-aos="fade-up">
+            <p>Я разработчик с фокусом на <strong>Backend</strong> и автоматизацию. Моя страсть — превращать рутинные задачи в эффективных ботов.</p>
+            <p>Работаю с <span class="highlight">Aiogram 3.x</span>, настраиваю серверы на Ubuntu и оборачиваю всё в Docker. Люблю чистый код и архитектуру, которую легко поддерживать.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title" data-aos="fade-up"><span>02.</span> Технологии</h2>
+        <div class="skills-grid">
+            <!-- Карточки навыков -->
+            <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fab fa-python icon"></i>
+                <h3>Python</h3>
+                <p>AsyncIO, OOP</p>
+            </div>
+            <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fas fa-robot icon"></i>
+                <h3>Aiogram</h3>
+                <p>FSM, Middlewares</p>
+            </div>
+            <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fas fa-database icon"></i>
+                <h3>PostgreSQL</h3>
+                <p>SQLAlchemy, Alembic</p>
+            </div>
+            <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="400">
+                <i class="fab fa-docker icon"></i>
+                <h3>Docker</h3>
+                <p>Compose, Deploy</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="container">
+        <h2 class="section-title" data-aos="fade-up"><span>03.</span> Что я построил</h2>
+        <div class="projects-grid">
+            <!-- Проект 1 -->
+            <div class="project-card glass" data-aos="fade-up">
+                <div class="project-header">
+                    <i class="far fa-folder-open folder-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <h3>E-shop Bot</h3>
+                <p>Полноценный магазин внутри Telegram. Корзина, категории товаров, интеграция с ЮКасса и админка для управления товарами.</p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Aiogram</span>
+                    <span>PostgreSQL</span>
+                </div>
+            </div>
+
+            <!-- Проект 2 -->
+            <div class="project-card glass" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-header">
+                    <i class="far fa-folder-open folder-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>AI Assistant</h3>
+                <p>Бот с интеграцией GPT-4 и Midjourney API. Умеет вести диалог, запоминать контекст и генерировать изображения по запросу.</p>
+                <div class="project-tech">
+                    <span>OpenAI API</span>
+                    <span>Redis</span>
+                    <span>Celery</span>
+                </div>
+            </div>
+
+            <!-- Проект 3 -->
+            <div class="project-card glass" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-header">
+                    <i class="far fa-folder-open folder-icon"></i>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Crypto Tracker</h3>
+                <p>Парсер курсов криптовалют с уведомлениями. Использует WebSockets для получения данных в реальном времени.</p>
+                <div class="project-tech">
+                    <span>WebSockets</span>
+                    <span>Pandas</span>
+                    <span>Plotly</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container text-center">
+        <div class="contact-box glass" data-aos="zoom-in">
+            <h2>Давайте поработаем!</h2>
+            <p>Я всегда открыт для новых предложений и интересных проектов. Если у вас есть идея для бота или нужен совет — пишите.</p>
+            <a href="https://t.me/Leksiikkkkk" class="btn primary big-btn">Написать в Telegram</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>Built with <i class="fas fa-code"></i> & <i class="fas fa-coffee"></i> by Me.</p>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    
+    <script>
+        // Инициализация анимаций скролла
+        AOS.init({
+            duration: 800,
+            offset: 100,
+            once: true
+        });
+
+        // Эффект печатания текста
+        var typed = new Typed('.typing-text', {
+            strings: ['Telegram Ботов.', 'Парсеры.', 'Backend системы.', 'Автоматизацию.', 'Mini-apps в телеграме.'],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true,
+            backDelay: 1500
+        });
+    </script>
+</body>
+</html>
